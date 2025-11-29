@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Cekrekan Lampu</title>
+  </head>
+  <body class="bg-gray-100">
+    <div
+      id="wrapper"
+      class="bg-gray-100 flex justify-center items-center min-h-screen w-full gap-4"
+      tw="bg-gray-100 bg-yellow-100"
+    >
+      <!-- Lampu 1 -->
+      <div class="flex flex-col gap-2">
+        <img src="img/off.gif" alt="" id="lampu1" class="w-32" />
+        <h1 class="text-xl font-semibold">Cekrekan Lampu</h1>
+        <button
+          class="px-4 py-2 bg-green-500 text-white rounded cursor-pointer hover:bg-green-600"
+          onclick="saklar('on', 1)"
+        >
+          Nyalakan Lampu 1
+        </button>
+        <button
+          class="px-4 py-2 bg-red-500 text-white rounded cursor-pointer hover:bg-red-600"
+          onclick="saklar('off', 1)"
+        >
+          Matikan Lampu 1
+        </button>
+      </div>
+
+      <!-- Lampu 2 -->
+      <div class="flex flex-col gap-2">
+        <img src="img/off.gif" alt="" id="lampu2" class="w-32" />
+        <h1 class="text-xl font-semibold">Cekrekan Lampu</h1>
+        <button
+          class="px-4 py-2 bg-green-500 text-white rounded cursor-pointer hover:bg-green-600"
+          onclick="saklar('on', 2)"
+        >
+          Nyalakan Lampu 2
+        </button>
+        <button
+          class="px-4 py-2 bg-red-500 text-white rounded cursor-pointer hover:bg-red-600"
+          onclick="saklar('off', 2)"
+        >
+          Matikan Lampu 2
+        </button>
+      </div>
+
+      <!-- Lampu 3 -->
+      <div class="flex flex-col gap-2">
+        <img src="img/off.gif" alt="" id="lampu3" class="w-32" />
+        <h1 class="text-xl font-semibold">Cekrekan Lampu</h1>
+        <button
+          class="px-4 py-2 bg-green-500 text-white rounded cursor-pointer hover:bg-green-600"
+          onclick="saklar('on', 3)"
+        >
+          Nyalakan Lampu 3
+        </button>
+        <button
+          class="px-4 py-2 bg-red-500 text-white rounded cursor-pointer hover:bg-red-600"
+          onclick="saklar('off', 3)"
+        >
+          Matikan Lampu 3
+        </button>
+      </div>
+    </div>
+
+    <script src="saklar.js"></script>
+  </body>
+</html>
